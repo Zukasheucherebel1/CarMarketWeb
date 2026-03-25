@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f5f6f8;
+  --color-surface: #ffffff;
+  --color-primary: #1a73e8;
+  --color-primary-dark: #0d1b2a;
+  --color-accent: #ff6b35;
+  --color-success: #4caf50;
+  --color-warning: #ff9800;
+  --color-danger: #ff4757;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: white;
+}
